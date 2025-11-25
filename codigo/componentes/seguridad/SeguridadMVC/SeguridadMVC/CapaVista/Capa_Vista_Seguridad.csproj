@@ -38,11 +38,18 @@
     <Reference Include="Capa_Controlador_Seguridad">
       <HintPath>..\CapaControlador\bin\Debug\Capa_Controlador_Seguridad.dll</HintPath>
     </Reference>
+    <Reference Include="Capa_Vista_Contabilidad">
+      <HintPath>..\..\..\..\..\modulos\contabilidad\Ejecución_Conta\Capa_Vista_Contabilidad\bin\Debug\Capa_Vista_Contabilidad.dll</HintPath>
+    </Reference>
     <Reference Include="Capa_Vista_Hoteleria">
       <HintPath>..\..\..\..\..\modulos\hoteleria\Modulos\Proyecto Principal\MDI_Hoteleria\Capa_Vista_Hoteleria\bin\Debug\Capa_Vista_Hoteleria.dll</HintPath>
     </Reference>
     <Reference Include="Capa_Vista_Navegador">
       <HintPath>..\..\..\..\navegador\NavegadorMVC\CapaVistaNavegador\bin\Debug\Capa_Vista_Navegador.dll</HintPath>
+    </Reference>
+    <Reference Include="Capa_Vista_Seguridad, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\modulos\contabilidad\seguridad\SeguridadMVC\SeguridadMVC\CapaVista\bin\Debug\Capa_Vista_Seguridad.dll</HintPath>
     </Reference>
     <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
     <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
@@ -62,6 +69,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Frm_LoginContabilidad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_LoginContabilidad.Designer.cs">
+      <DependentUpon>Frm_LoginContabilidad.cs</DependentUpon>
+    </Compile>
     <Compile Include="Frm_Permisos_Perfiles.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -194,6 +207,12 @@
     <Compile Include="Frm_cambiar_contrasena.Designer.cs">
       <DependentUpon>Frm_cambiar_contrasena.cs</DependentUpon>
     </Compile>
+    <Compile Include="Pacientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pacientes.Designer.cs">
+      <DependentUpon>Pacientes.cs</DependentUpon>
+    </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
@@ -303,6 +322,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Frm_cambiar_contrasena.resx">
       <DependentUpon>Frm_cambiar_contrasena.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pacientes.resx">
+      <DependentUpon>Pacientes.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

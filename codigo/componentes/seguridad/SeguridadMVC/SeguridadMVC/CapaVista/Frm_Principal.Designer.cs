@@ -86,6 +86,7 @@ namespace Capa_Vista_Seguridad
             this.toolTip = new System.Windows.Forms.ToolTip(this.components);
             this.Pnl_Superior = new System.Windows.Forms.Panel();
             this.Pic_Cerrar = new System.Windows.Forms.PictureBox();
+            this.contabilidadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip.SuspendLayout();
             this.toolStrip.SuspendLayout();
             this.statusStrip.SuspendLayout();
@@ -105,12 +106,13 @@ namespace Capa_Vista_Seguridad
             this.toolsMenu,
             this.windowsMenu,
             this.helpMenu,
-            this.seguridadToolStripMenuItem});
+            this.seguridadToolStripMenuItem,
+            this.contabilidadToolStripMenuItem});
             this.menuStrip.Location = new System.Drawing.Point(0, 47);
             this.menuStrip.MdiWindowListItem = this.windowsMenu;
             this.menuStrip.Name = "menuStrip";
             this.menuStrip.Padding = new System.Windows.Forms.Padding(5, 2, 1778, 2);
-            this.menuStrip.Size = new System.Drawing.Size(2395, 28);
+            this.menuStrip.Size = new System.Drawing.Size(2654, 28);
             this.menuStrip.TabIndex = 0;
             this.menuStrip.Text = "MenuStrip";
             // 
@@ -580,6 +582,13 @@ namespace Capa_Vista_Seguridad
             this.Pic_Cerrar.TabStop = false;
             this.Pic_Cerrar.Click += new System.EventHandler(this.Pic_Cerrar_Click);
             // 
+            // contabilidadToolStripMenuItem
+            // 
+            this.contabilidadToolStripMenuItem.Name = "contabilidadToolStripMenuItem";
+            this.contabilidadToolStripMenuItem.Size = new System.Drawing.Size(109, 24);
+            this.contabilidadToolStripMenuItem.Text = "Contabilidad";
+            this.contabilidadToolStripMenuItem.Click += new System.EventHandler(this.contabilidadToolStripMenuItem_Click);
+            // 
             // Frm_Principal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -668,6 +677,7 @@ namespace Capa_Vista_Seguridad
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel1;
         private System.Windows.Forms.Panel Pnl_Superior;
         private System.Windows.Forms.PictureBox Pic_Cerrar;
+        private System.Windows.Forms.ToolStripMenuItem contabilidadToolStripMenuItem;
     }
 }
 
