@@ -186,7 +186,13 @@ namespace Capa_Vista_Seguridad
             this.Close();
         }
 
-
+        private void contabilidadToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Capa_Vista_Contabilidad.Frm_Ejecucion formContabilidad = new Capa_Vista_Contabilidad.Frm_Ejecucion();
+            formContabilidad.ShowDialog();
+            this.Close();
+        }
     }
 
 }

@@ -107,6 +107,7 @@ namespace Capa_Vista_Seguridad
                 {302, usuariosToolStripMenuItem},
                 {303, perfilesToolStripMenuItem},
                 {304, modulosToolStripMenuItem},
+                {30001, enfermeriaToolStripMenuItem},
                 {305, Btn_Aplicacion}
             };
 
@@ -344,6 +345,12 @@ namespace Capa_Vista_Seguridad
         {
             Frm_PruebaNavegador nav = new Frm_PruebaNavegador();
             nav.ShowDialog();
+        }
+
+        private void enfermeriaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Pacientes pacientes = new Pacientes();
+            pacientes.ShowDialog();
         }
     }
 }

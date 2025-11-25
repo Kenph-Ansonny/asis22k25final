@@ -17,6 +17,7 @@ namespace Capa_Vista_Seguridad
         {
             InitializeComponent();
             //parametros para navegador
+            //parametros para navegador
             Capa_Controlador_Navegador.Cls_ConfiguracionDataGridView config = new Capa_Controlador_Navegador.Cls_ConfiguracionDataGridView
             {
                 Ancho = 1100,
@@ -25,25 +26,20 @@ namespace Capa_Vista_Seguridad
                 PosY = 300,
                 ColorFondo = Color.AliceBlue,
                 TipoScrollBars = ScrollBars.Both,
-                Nombre = "dgv_empleados"
+                Nombre = "Dgv_Catalogo_De_Cuentas"
             };
 
             string[] columnas = {
-                    "Tbl_Perfil",
-                    "Pk_Id_Perfil",
-                    "Cmp_Puesto_Perfil",
-                    "Cmp_Descripcion_Perfil",
-                    "Cmp_Estado_Perfil",
-                    "Cmp_Tipo_Perfil"
-                };
-
-            string[] sEtiquetas = {
-                    "Código Perfil",
-                    "Puesto del Perfil",
-                    "Descripción del Perfil",
-                    "Estado del Perfil",
-                    "Tipo de Perfil"
-                };
+                "tbl_paciente",
+                "pk_idPaciente",
+                "nombrePaciente",
+                "apellidoPaciente",
+                "fechaNacimientoPaciente",
+                "sexoPaciente",
+                "direccionPaciente",
+                "telefonoPaciente",
+                "estadoPaciente"
+            };
 
 
             int id_aplicacion = 303;
@@ -53,7 +49,6 @@ namespace Capa_Vista_Seguridad
             navegador1.configurarDataGridView(config);
             navegador1.SNombreTabla = columnas[0];
             navegador1.SAlias = columnas;
-            navegador1.SEtiquetas = sEtiquetas;
             navegador1.mostrarDatos();
         }
     }
